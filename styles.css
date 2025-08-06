@@ -1,0 +1,9 @@
+.highlight-checkbox {
+  margin: 8px;
+  transform: scale(1.3);
+  cursor: pointer;
+}
+.highlighted-video {
+  background-color: #c2f0c2 !important;
+  border-left: 4px solid green;
+}

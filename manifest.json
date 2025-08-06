@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "YouTube Video Highlighter",
+  "version": "1.3.0",
+  "description": "Highlight YouTube videos, track titles, and open saved list in a new tab.",
+  "permissions": ["storage", "tabs"],
+  "host_permissions": ["*://www.youtube.com/*"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "View Saved Titles"
+  },
+  "content_scripts": [
+    {
+      "matches": ["*://www.youtube.com/*"],
+      "js": ["content.js"],
+      "css": ["styles.css"]
+    }
+  ]
+}
